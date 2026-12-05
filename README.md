@@ -17,3 +17,8 @@ The GitHub connector used to publish this repo is text-only, so the workbooks ar
 - **[GitHub_Additions_2026-11-28.txt](GitHub_Additions_2026-11-28.txt)** — The same November 28 list as plain text, with repo links.
 
 This repository is a snapshot of those lists. It does not change any of the repositories it describes.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
